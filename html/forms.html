@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form>
+      <label>Name:</label>
+      <!-- request will go in {name: value} pair. In this case, if user enters "krishna", the request will be {userName: Krishna}-->
+      <input type="text" name="userName" required />
+      <br />
+      <br />
+      <label>Father Name:</label>
+      <input type="text" name="userFatherName" />
+      <br />
+      <br />
+      <label>Age:</label>
+      <input type="number" name="age" />
+      <br />
+      <br />
+
+      <div class="radio-btn">
+        <p style="display: inline">Gender:</p>
+
+        <!--if we provide same name to multiple <input type = radio> they will be grouped together and only one can be selected-->
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="male" value="male" />
+
+        <label for="female">Female</label>
+        <input type="radio" name="gender" id="female" value="female" />
+
+        <label for="others">Other</label>
+        <input type="radio" name="gender" id="others" value="others" />
+      </div>
+
+      <div class="checkbox">
+        <p>Subjects (pick any five):</p>
+        <label for="maths">Maths</label>
+        <input type="checkbox" name="subject" id="maths" value="Maths" />
+
+        <label for="english">English</label>
+        <input type="checkbox" name="subject" id="english" value="English" />
+
+        <label for="physics">Physics</label>
+        <input type="checkbox" name="subject" id="physics" value="Physics" />
+
+        <label for="chemistry">Chemistry</label>
+        <input type="checkbox" name="subject" id="chemistry" />
+
+        <label for="biology">Biology</label>
+        <input type="checkbox" name="subject" id="biology" />
+
+        <label for="physicalEducation">Physical Education</label>
+        <input type="checkbox" name="subject" id="physicalEducation" />
+
+        <label for="programming">Programming</label>
+        <input type="checkbox" name="subject" id="programming" />
+      </div>
+
+      <input type="file" name="file" id="file" />
+
+      <select name="course" id="course">
+        <option value="cse">Computer Science</option>
+        <option value="it">Information Technology</option>
+        <option value="me">Machenical Engineering</option>
+        <option value="ce">Civil Engineering</option>
+      </select>
+
+      <br />
+      <br />
+      <input type="submit" />
+    </form>
+  </body>
+</html>
