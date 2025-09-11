@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!--Audio file-->
+    <!--Not recommened method - No fallback-->
+    <audio src="./static/file_example_MP3_700KB.mp3" controls>
+    </audio>
+
+    <audio>
+        <source src="./static/file_example_MP3_700KB.mp3" type="audio/ogg">
+        <!--Fall back- if browser doesn't support first one-->
+        <source src="./static/file_example_OOG_1MG.ogg" type="audio/ogg">
+        <!--Message if no source works-->
+        Your browser doesn't support audio file
+    </audio>
+
+
+
+    <!-- Video files-->
+    <video>
+        <source src="sample_video.mp4" type="video/mp4">
+        <source src="sample_video.ogg" type="video/ogg">
+        Your browser does not support video files
+    </video>
+
+    <!--To embed the youtube video: copy the embed url. If picking from url bar make it in below format si={videoId}-->
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/NGYp1zCBthk?si=GUuutgOyyCTrnR1g"
+    ></iframe>
+  </body>
+</html>
